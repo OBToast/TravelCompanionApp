@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="fuel_efficencies_array">
+        <item>Miles per Gallon (MPG)</item>
+        <item>Kilometers per Liter (Km/L</item>
+    </string-array>
+
+    <string-array name="fuel_efficencies_rates">
+        <item>1.0</item>
+        <item>0.425</item>
+        <item>1</item>
+    </string-array>
+</resources>

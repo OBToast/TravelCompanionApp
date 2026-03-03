@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="conversion_array">
+        <item>USD</item>
+        <item>AUD</item>
+        <item>JPY</item>
+        <item>GBP</item>
+        <item>EUR</item>
+        <item>Miles per Gallon (MPG)</item>
+        <item>Kilometers per Liter (Km/L</item>
+        <item>Gallons</item>
+        <item>Litres</item>
+        <item>Miles</item>
+        <item>Kilometers</item>
+        <item>Celsius</item>
+        <item>Fahrenheit</item>
+        <item>Kelvin</item>
+    </string-array>
+
+    <string-array name="conversion_rates">
+        <item>1.0</item>
+        <item>1.55</item>
+        <item>148.5</item>
+        <item>0.78</item>
+        <item>0.92</item>
+        <item>1.0</item>
+        <item>0.425</item>
+        <item>1</item>
+        <item>3.785</item>
+        <item>1</item>
+        <item>1.852</item>
+    </string-array>
+</resources>

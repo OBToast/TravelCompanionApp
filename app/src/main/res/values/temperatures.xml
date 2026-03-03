@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="temperature_array">
+        <item>Fahrenheit</item>
+        <item>Celius</item>
+        <item>Kelvin</item>
+    </string-array>
+
+    <string-array name="temperature_rates">
+        <item>1.0</item>
+        <item>0.425</item>
+    </string-array>
+</resources>
